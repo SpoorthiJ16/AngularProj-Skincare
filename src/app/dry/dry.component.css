@@ -1,0 +1,34 @@
+body {
+    margin: 10;
+    padding: 10;
+    background-image: url("https://th.bing.com/th/id/OIP.nFuP0GrGtaqyVuWSkquKowHaE7?w=280&h=187&c=7&r=0&o=5&dpr=1.5&pid=1.7");
+    background-size: cover;
+    background-position-y: top;
+}
+
+.container {
+    padding-left: 90%;
+    width: 80%;
+    max-width: 80%;
+    margin: 0 auto;
+    padding: 10%;
+    margin-left: 24%;
+    
+}
+
+.content {
+    float: right;
+    background-color: rgba(248, 242, 242, 0.8);
+    padding: 50%;
+    border-radius: 50px;
+}
+
+h1 { 
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+p { 
+    font-size: 20px;
+}
+

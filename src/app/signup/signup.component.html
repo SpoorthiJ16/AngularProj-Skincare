@@ -1,0 +1,147 @@
+
+<body>
+<div class="container d-flex justify-content-center" >
+  <div class="row my-5" >
+    <div class="col-md-6 text-left text-white lcol" >
+      <div class="greeting"><h3>Welcome to <span class="txt">stoke</span></h3></div>
+      <h6 class="mt-3">let's light some fire and get the show on the road...</h6>
+      <div class="footer">
+        <div class="socials d-flex flex-row justify-content-between text-white">
+          <div class="d-flex flex-row"><i class="fab fa-linkedin-in"></i><i class="fab fa-facebook-f"></i><i class="fab fa-twitter"></i></div>
+          <span style="color: rgb(227, 240, 228);"><h6>Privacy Policy</h6></span>
+          <span style="color: rgb(227, 240, 228);"><h6>&copy; Glow Receipe</h6></span>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6 rcol">
+      <form [formGroup]="RegiForm" (ngSubmit)="onSubmit()">
+        <h2 class="heading mb-4">Sign up</h2>
+        <div class="form-group fone mt-2">
+          <i class="fas fa-user"></i>
+          <input type="text" class="form-control" placeholder="Username" formControlName="username">
+          <div
+
+ 
+
+              *ngIf="RegiForm.get('username')?.invalid && (RegiForm.get('username')?.dirty || RegiForm.get('username')?.touched)"
+
+ 
+
+               class="error-message" style="color: white;">
+
+ 
+
+ 
+
+ 
+
+              Username is required.
+
+ 
+
+ 
+
+ 
+
+            </div>
+        </div>
+
+        <div class="form-group fone mt-2" >
+          <i class="fas fa-envelope"></i>
+          <input type="email" class="form-control" placeholder="Work email" formControlName="email">
+          <div
+
+ 
+
+              *ngIf="RegiForm.get('email')?.invalid && (RegiForm.get('email')?.dirty || RegiForm.get('email')?.touched)"
+
+ 
+
+               class="error-message" style="color: white;">
+
+ 
+
+ 
+
+ 
+
+              Email is required and should be in correct format.
+
+ 
+
+ 
+
+ 
+
+            </div>
+        </div>
+        <div class="form-group fone mt-2">
+          <i class="fas fa-lock"></i>
+          <input type="password" class="form-control" placeholder="Password" formControlName="password">
+          <div
+
+ 
+
+              *ngIf="RegiForm.get('password')?.invalid && (RegiForm.get('password')?.dirty || RegiForm.get('password')?.touched)"
+
+ 
+
+               class="error-message" style="color: white;">
+
+ 
+
+ 
+
+ 
+
+              Password required and should be at least 6 characters long.
+
+ 
+
+ 
+
+ 
+
+            </div>
+          <div class="image"><i class="fas fa-eye"></i></div>
+        </div>
+        <div class="form-group fone mt-2" >
+          <i class="fas fa-envelope"></i>
+          <input type="password" class="form-control" placeholder="confirmpassword" formControlName="confirmpassword">
+          <div
+
+ 
+
+              *ngIf="RegiForm.get('confirmpassword')?.invalid && (RegiForm.get('confirmpassword')?.dirty || RegiForm.get('confirmpassword')?.touched)"
+
+ 
+
+               class="error-message" style="color: white;">
+
+ 
+
+ 
+
+ 
+
+              Password and confirm password should be same.
+
+ 
+
+ 
+
+ 
+
+            </div>
+        </div>
+        <input type="checkbox" class="form-check-input ml-0" id="exampleCheck1">
+        <label class="form-check-label ml-3" for="exampleCheck1">&nbsp; &nbsp;  <br>I agree to Stoke <u>Terms</u> and <u>Privacy Policy</u></label>
+      
+
+        <button type="submit" [disabled]="!RegiForm.valid" class="btn btn-success" onclick="window.location.href='login'">Get Started Now</button>
+        <p class="exist mt-4">Existing user? <span><a href="login" class>Log in</a></span></p>
+         </form>
+    </div>
+  </div>
+</div>
+</body>

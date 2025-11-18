@@ -1,0 +1,1293 @@
+<html>
+    <head>
+        <link href="//maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" rel="stylesheet" id="bootstrap-css">
+<script src="//maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+<script src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+<link href="//maxcdn.bootstrapcdn.com/bootstrap/3.3.0/css/bootstrap.min.css" rel="stylesheet" id="bootstrap-css">
+<script src="//maxcdn.bootstrapcdn.com/bootstrap/3.3.0/js/bootstrap.min.js"></script>
+<script src="//code.jquery.com/jquery-1.11.1.min.js"></script>
+    </head>
+
+
+<body>
+<section id="team" class="pb-5">
+    <div class="container">
+        <h5 class="section-title h1">Cleansers</h5>
+        <div class="row">
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div class="image-flip" >
+                    <div class="mainflip flip-0">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="https://images-static.nykaa.com/media/catalog/product/tr:h-800,w-800,cm-pad_resize/5/9/5942674BLUEN00000037_1.jpg" alt="card image" style="width: 70%; height: 70%;"></p>
+                                    <!-- <div class="items">
+                                        <div *ngFor="let item of items" class="item"> -->
+                                        <!-- <h3>{{ item.name }}</h3> -->
+                                        <!-- <p>Price: ${{ item.price }}</p> -->
+                                        <!-- <h2 class="card-title">{{ item.name }}</h2> -->
+                                        <!-- <h4 class="card-text">Price: ${{ item.price }}</h4>
+                                        </div> -->
+                                        <!-- <a href="https://www.fiverr.com/share/qb8D02" class="btn btn-primary btn-sm"><i class="fa fa-plus"></i></a> -->
+                                        <h2 class="card-title">Shubhr Honey Face Cleanser</h2>
+                                    <h4 class="card-text">345₹</h4>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h3 class="card-title"><b>Shubhr Honey Face Cleanser</b></h3>
+                                    <p class="card-text"><b>How To Use:</b>Apply a small amount to dampened skin, massage gently with the face wash.
+                                                                    
+                                                                  Rinse with water.
+                                                                    </p>
+                                     <p><b>Ingredients:</b>Raw Honey, Aloe Vera, Rose Extract, Anantmool, Nagkesar,  Decyl Glucoside, DMDMH, Kathon CG.</p>
+                                    
+                                    <!-- <button (click)="addToCart(item)">Add to Cart</button> -->
+                                    <div class="product">
+                                        <button class="add-to-cart-btn" (click)="addToCart()">Add to Cart</button>
+                                    </div>
+                                     <div class="quantity-container">
+                                          <span>Quantity:</span>
+                                        <div>
+                                          <span class="quantity-btn" (click)="decrement()">-</span>
+                                          <span>{{ quantity }}</span>
+                                          <span class="quantity-btn" (click)="increment()">+</span>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            <!-- </div>
+</div></section> -->
+  <!-- ./Team member -->
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div class="image-flip" ontouchstart="this.classList.toggle('hover');">
+                    <div class="mainflip">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="/assets/cln2.jpg" alt="card image" style="width: 70%; height: 90%;"></p>
+                                    <h2 class="card-title">GLOW FLOW CARE</h2>
+                                    <h4 class="card-text">₹657</h4>
+                                    <!-- <a href="https://www.fiverr.com/share/qb8D02" class="btn btn-primary btn-sm"><i class="fa fa-plus"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h3 class="card-title"><b>Shubhr Honey Face Cleanser</b></h3>
+                                    <p class="card-text"><b>How To Use:</b>Apply a small amount to dampened skin, massage gently with the face wash.
+                                                                    Focus on T-Zone, chin, and forehead.
+                                                                  Rinse with water.
+                                                                    You may follow with your favorite serum or moisturizer.</p>
+                                     <p><b>Ingredients:</b>Raw Honey, Aloe Vera, Rose Extract, Anantmool, Nagkesar, Gajar Beej, Gulab Ark, Steam Distilled Water, Decyl Glucoside, DMDMH, Kathon CG.</p>
+                                    
+                                    <div class="product">
+                                        <button class="add-to-cart-btn" (click)="addToCart()">Add to Cart</button>
+                                    </div>
+                                     <div class="quantity-container">
+                                          <span>Quantity:</span>
+                                        <div>
+                                          <span class="quantity-btn" (click)="decrement()">-</span>
+                                          <span>{{ quantity }}</span>
+                                          <span class="quantity-btn" (click)="increment()">+</span>
+                                        </div>
+                                    </div>
+
+                                  </div>
+                                </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ./Team member -->
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div class="image-flip" ontouchstart="this.classList.toggle('hover');">
+                    <div class="mainflip">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="/assets/cln3.webp" alt="card image" style="width: 70%; height: 70%;"></p>
+                                    <h2 class="card-title">ALO PURPLE</h2>
+                                    <h4 class="card-text">₹750</h4>
+                                    <!-- <a href="https://www.fiverr.com/share/qb8D02" class="btn btn-primary btn-sm"><i class="fa fa-plus"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h3 class="card-title"><b>ALO PURPLE</b></h3>
+                                    <p class="card-text"><b>How To Use:</b>Apply a small amount to dampened skin, massage gently with the face wash.
+                                                                    Focus on T-Zone, chin, and forehead.
+                                                                  Rinse with water.
+                                                                    You may follow with your favorite serum or moisturizer.</p>
+                                     <p><b>Ingredients:</b>Raw Honey, Aloe Vera, Rose Extract, Anantmool, Nagkesar, Gajar Beej, Gulab Ark, Steam Distilled Water, Decyl Glucoside, DMDMH, Kathon CG.</p>
+                                    
+                                    <div class="product">
+                                        <button class="add-to-cart-btn" (click)="addToCart()">Add to Cart</button>
+                                    </div>
+                                    <div class="quantity-container">
+                                          <span>Quantity:</span>
+                                        <div>
+                                          <span class="quantity-btn" (click)="decrement()">-</span>
+                                          <span>{{ quantity }}</span>
+                                          <span class="quantity-btn" (click)="increment()">+</span>
+                                        </div>
+                                    </div> 
+
+                                  </div>
+                                </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ./Team member -->
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div class="image-flip" ontouchstart="this.classList.toggle('hover');">
+                    <div class="mainflip">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="/assets/cln4.jpg" alt="card image" style="width: 70%; height: 70%;"></p>
+                                    <h2 class="card-title">Rose Cleanser</h2>
+                                    <h4 class="card-text">345₹</h4>
+                                    <!-- <a href="https://www.fiverr.com/share/qb8D02" class="btn btn-primary btn-sm"><i class="fa fa-plus"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h3 class="card-title"><b>Rose Cleanser</b></h3>
+                                    <p class="card-text"><b>How To Use:</b>Apply a small amount to dampened skin, massage gently with the face wash.
+                                                                    Focus on T-Zone, chin, and forehead.
+                                                                  Rinse with water.
+                                                                    You may follow with your favorite serum or moisturizer.</p>
+                                     <p><b>Ingredients:</b>Raw Honey, Aloe Vera, Rose Extract, Anantmool, Nagkesar, Gajar Beej, Gulab Ark, Steam Distilled Water, Decyl Glucoside, DMDMH, Kathon CG.</p>
+                                    
+                                    <div class="product">
+                                        <button class="add-to-cart-btn" (click)="addToCart()">Add to Cart</button>
+                                    </div>
+                                    <!-- <div class="quantity-container">
+                                          <span>Quantity:</span>
+                                        <div>
+                                          <span class="quantity-btn" (click)="decrement()">-</span>
+                                          <span>{{ quantity }}</span>
+                                          <span class="quantity-btn" (click)="increment()">+</span>
+                                        </div>
+                                    </div> -->
+
+                                  </div>
+                                </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ./Team member -->
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div class="image-flip" ontouchstart="this.classList.toggle('hover');">
+                    <div class="mainflip">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="/assets/cln5.webp"></p>
+                                    <h2 class="card-title">Stuncare Cleanser</h2>
+                                    <h4 class="card-text">345₹</h4>
+                                    <!-- <a href="https://www.fiverr.com/share/qb8D02" class="btn btn-primary btn-sm"><i class="fa fa-plus"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h3 class="card-title"><b>Stuncare Cleanser</b></h3>
+                                    <p class="card-text"><b>How To Use:</b>Apply a small amount to dampened skin, massage gently with the face wash.
+                                                                    Focus on T-Zone, chin, and forehead.
+                                                                  Rinse with water.
+                                                                    You may follow with your favorite serum or moisturizer.</p>
+                                     <p><b>Ingredients:</b>Raw Honey, Aloe Vera, Rose Extract, Anantmool, Nagkesar, Gajar Beej, Gulab Ark, Steam Distilled Water, Decyl Glucoside, DMDMH, Kathon CG.</p>
+                                    
+                                    <div class="product">
+                                        <button class="add-to-cart-btn" (click)="addToCart()">Add to Cart</button>
+                                    </div>
+                                    <!-- <div class="quantity-container">
+                                          <span>Quantity:</span>
+                                        <div>
+                                          <span class="quantity-btn" (click)="decrement()">-</span>
+                                          <span>{{ quantity }}</span>
+                                          <span class="quantity-btn" (click)="increment()">+</span>
+                                        </div>
+                                    </div> -->
+
+                                  </div>
+                                </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ./Team member -->
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div class="image-flip" ontouchstart="this.classList.toggle('hover');">
+                    <div class="mainflip">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="/assets/cln6.jpg" style="width: 70%; height: 30%;"></p>
+                                    <h2 class="card-title">Varsha Cleanser</h2>
+                                    <h4 class="card-text">345₹</h4>
+                                    <!-- <a href="https://www.fiverr.com/share/qb8D02" class="btn btn-primary btn-sm"><i class="fa fa-plus"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h3 class="card-title"><b>Varsha Cleanser</b></h3>
+                                    <p class="card-text"><b>How To Use:</b>Apply a small amount to dampened skin, massage gently with the face wash.
+                                                                    Focus on T-Zone, chin, and forehead.
+                                                                  Rinse with water.
+                                                                    You may follow with your favorite serum or moisturizer.</p>
+                                     <p><b>Ingredients:</b>Raw Honey, Aloe Vera, Rose Extract, Anantmool, Nagkesar, Gajar Beej, Gulab Ark, Steam Distilled Water, Decyl Glucoside, DMDMH, Kathon CG.</p>
+                                    
+                                    <div class="product">
+                                        <button class="add-to-cart-btn" (click)="addToCart()">Add to Cart</button>
+                                    </div>
+                                    <div class="quantity-container">
+                                          <span>Quantity:</span>
+                                        <div>
+                                          <span class="quantity-btn" (click)="decrement()">-</span>
+                                          <span>{{ quantity }}</span>
+                                          <span class="quantity-btn" (click)="increment()">+</span>
+                                        </div>
+                                    </div>
+
+                                  </div>
+                                </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+</div></div></section>
+
+
+
+
+
+
+<section id="team" class="pb-5">
+    <div class="container">
+        <h5 class="section-title h1">ACTIVES</h5>
+        <div class="row">
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div class="image-flip" >
+                    <div class="mainflip flip-0">
+
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="/assets/mos1.jpg" style="width: 70%; height: 70%;"></p>
+                                    <h2 class="card-title">Shubhr Honey Serum</h2>
+                                    <h4 class="card-text">345₹</h4>
+                                    <!-- <a href="https://www.fiverr.com/share/qb8D02" class="btn btn-primary btn-sm"><i class="fa fa-plus"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h3 class="card-title"><b>Shubhr Honey Serum</b></h3>
+                                    <p class="card-text"><b>How To Use:</b>Apply a small amount to dampened skin, massage gently with the face wash.
+                                                                    
+                                                                  Rinse with water.
+                                                                    </p>
+                                     <p><b>Ingredients:</b>Raw Honey, Aloe Vera, Rose Extract, Anantmool, Nagkesar,  Decyl Glucoside, DMDMH, Kathon CG.</p>
+                                    
+                                    <div class="product">
+                                        <button class="add-to-cart-btn" (click)="addToCart()">Add to Cart</button>
+                                    </div>
+                                    <div class="quantity-container">
+                                          <span>Quantity:</span>
+                                        <div>
+                                          <span class="quantity-btn" (click)="decrement()">-</span>
+                                          <span>{{ quantity }}</span>
+                                          <span class="quantity-btn" (click)="increment()">+</span>
+                                        </div>
+                                    </div>
+
+                                  </div>
+                                </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ./Team member -->
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div class="image-flip" ontouchstart="this.classList.toggle('hover');">
+                    <div class="mainflip">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="/assets/mos2.jpg" alt="card image" style="width: 70%; height: 90%;"></p>
+                                    <h2 class="card-title">Gopure</h2>
+                                    <h4 class="card-text">₹750</h4>
+                                    <!-- <a href="https://www.fiverr.com/share/qb8D02" class="btn btn-primary btn-sm"><i class="fa fa-plus"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h3 class="card-title"><b>Gopure</b></h3>
+                                    <p class="card-text"><b>How To Use:</b>Apply a small amount to dampened skin, massage gently with the face wash.
+                                                                    Focus on T-Zone, chin, and forehead.
+                                                                  Rinse with water.
+                                                                    You may follow with your favorite serum or moisturizer.</p>
+                                     <p><b>Ingredients:</b>Raw Honey, Aloe Vera, Gulab Ark, Decyl Glucoside, DMDMH, Kathon CG.</p>
+                                    
+                                    <div class="product">
+                                        <button class="add-to-cart-btn" (click)="addToCart()">Add to Cart</button>
+                                    </div>
+                                    <div class="quantity-container">
+                                          <span>Quantity:</span>
+                                        <div>
+                                          <span class="quantity-btn" (click)="decrement()">-</span>
+                                          <span>{{ quantity }}</span>
+                                          <span class="quantity-btn" (click)="increment()">+</span>
+                                        </div>
+                                    </div>
+
+                                  </div>
+                                </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ./Team member -->
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div class="image-flip" ontouchstart="this.classList.toggle('hover');">
+                    <div class="mainflip">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="/assets/mos3.jpg" alt="card image" style="width: 70%; height: 70%;"></p>
+                                    <h2 class="card-title">PEARL PINTU</h2>
+                                    <h4 class="card-text">345₹</h4>
+                                    <!-- <a href="https://www.fiverr.com/share/qb8D02" class="btn btn-primary btn-sm"><i class="fa fa-plus"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h3 class="card-title"><b>PEARL PINTU</b></h3>
+                                    <p class="card-text"><b>How To Use:</b>Apply a small amount to dampened skin, massage gently with the face wash.
+                                                                    Focus on T-Zone, chin, and forehead.
+                                                                  Rinse with water.
+                                                                    You may follow with your favorite serum or moisturizer.</p>
+                                     <p><b>Ingredients:</b>Raw Honey, Aloe Vera, Rose Extract, Anantmool, Nagkesar, Gajar Beej, Gulab Ark, Steam Distilled Water, Decyl Glucoside, DMDMH, Kathon CG.</p>
+                                    
+                                    <div class="product">
+                                        <button class="add-to-cart-btn" (click)="addToCart()">Add to Cart</button>
+                                    </div>
+                                    <div class="quantity-container">
+                                          <span>Quantity:</span>
+                                        <div>
+                                          <span class="quantity-btn" (click)="decrement()">-</span>
+                                          <span>{{ quantity }}</span>
+                                          <span class="quantity-btn" (click)="increment()">+</span>
+                                        </div>
+                                    </div>
+
+                                  </div>
+                                </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ./Team member -->
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div class="image-flip" ontouchstart="this.classList.toggle('hover');">
+                    <div class="mainflip">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="/assets/mos4.jpg" alt="card image" style="width: 70%; height: 70%;"></p>
+                                    <h2 class="card-title">PONDS PURIT</h2>
+                                    <h4 class="card-text">345₹</h4>
+                                    <!-- <a href="https://www.fiverr.com/share/qb8D02" class="btn btn-primary btn-sm"><i class="fa fa-plus"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h3 class="card-title"><b>PONDS PURIT</b></h3>
+                                    <p class="card-text"><b>How To Use:</b>Apply a small amount to dampened skin, massage gently with the face wash.
+                                                                    Focus on T-Zone, chin, and forehead.
+                                                                  Rinse with water.
+                                                                    You may follow with your favorite serum or moisturizer.</p>
+                                     <p><b>Ingredients:</b>Raw Honey, Aloe Vera, Rose Extract, Anantmool, Nagkesar, Gajar Beej, Gulab Ark, Steam Distilled Water, Decyl Glucoside, DMDMH, Kathon CG.</p>
+                                    
+                                    <div class="product">
+                                        <button class="add-to-cart-btn" (click)="addToCart()">Add to Cart</button>
+                                    </div>
+                                    <div class="quantity-container">
+                                          <span>Quantity:</span>
+                                        <div>
+                                          <span class="quantity-btn" (click)="decrement()">-</span>
+                                          <span>{{ quantity }}</span>
+                                          <span class="quantity-btn" (click)="increment()">+</span>
+                                        </div>
+                                    </div>
+
+                                  </div>
+                                </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ./Team member -->
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div class="image-flip" ontouchstart="this.classList.toggle('hover');">
+                    <div class="mainflip">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="/assets/mos5.jpg"></p>
+                                    <h2 class="card-title">LOREAL SERUM</h2>
+                                    <h4 class="card-text">₹350</h4>
+                                    <!-- <a href="https://www.fiverr.com/share/qb8D02" class="btn btn-primary btn-sm"><i class="fa fa-plus"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h3 class="card-title"><b>LOREAL SERUM</b></h3>
+                                    <p class="card-text"><b>How To Use:</b>Apply a small amount to dampened skin, massage gently with the face wash.
+                                                                    Focus on T-Zone, chin, and forehead.
+                                                                  Rinse with water.
+                                                                    You may follow with your favorite serum or moisturizer.</p>
+                                     <p><b>Ingredients:</b>Raw Honey, Aloe Vera, Rose Extract, Anantmool, Nagkesar, Gajar Beej, Gulab Ark, Steam Distilled Water, Decyl Glucoside, DMDMH, Kathon CG.</p>
+                                    
+                                    <div class="product">
+                                        <button class="add-to-cart-btn" (click)="addToCart()">Add to Cart</button>
+                                    </div>
+                                    <div class="quantity-container">
+                                          <span>Quantity:</span>
+                                        <div>
+                                          <span class="quantity-btn" (click)="decrement()">-</span>
+                                          <span>{{ quantity }}</span>
+                                          <span class="quantity-btn" (click)="increment()">+</span>
+                                        </div>
+                                    </div>
+
+                                  </div>
+                                </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ./Team member -->
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div class="image-flip" ontouchstart="this.classList.toggle('hover');">
+                    <div class="mainflip">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="/assets/cln6.jpg" style="width: 70%; height: 30%;"></p>
+                                    <h2 class="card-title">GABRIEL GAJAR</h2>
+                                    <h4 class="card-text">345₹</h4>
+                                    <!-- <a href="https://www.fiverr.com/share/qb8D02" class="btn btn-primary btn-sm"><i class="fa fa-plus"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h3 class="card-title"><b>GABRIEL GAJAR</b></h3>
+                                    <p class="card-text"><b>How To Use:</b>Apply a small amount to dampened skin, massage gently with the face wash.
+                                                                    Focus on T-Zone, chin, and forehead.
+                                                                  Rinse with water.
+                                                                    You may follow with your favorite serum or moisturizer.</p>
+                                     <p><b>Ingredients:</b>Raw Honey, Aloe Vera, Rose Extract, Anantmool, Nagkesar, Gajar Beej, Gulab Ark, Steam Distilled Water, Decyl Glucoside, DMDMH, Kathon CG.</p>
+                                    
+                                    <div class="product">
+                                        <button class="add-to-cart-btn" (click)="addToCart()">Add to Cart</button>
+                                    </div>
+                                    <div class="quantity-container">
+                                          <span>Quantity:</span>
+                                        <div>
+                                          <span class="quantity-btn" (click)="decrement()">-</span>
+                                          <span>{{ quantity }}</span>
+                                          <span class="quantity-btn" (click)="increment()">+</span>
+                                        </div>
+                                    </div>
+
+                                  </div>
+                                </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+</div></div></section>
+
+
+
+
+
+
+
+<section id="team" class="pb-5">
+    <div class="container">
+        <h5 class="section-title h1">MOISTURISERS</h5>
+        <div class="row">
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div class="image-flip" >
+                    <div class="mainflip flip-0">
+
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="/assets/a1.jpg" alt="card image" style="width: 70%; height: 70%;"></p>
+                                    <h2 class="card-title">Neotrogena</h2>
+                                    <h4 class="card-text">₹700</h4>
+                                    <!-- <a href="https://www.fiverr.com/share/qb8D02" class="btn btn-primary btn-sm"><i class="fa fa-plus"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h3 class="card-title"><b>Neotrogena</b></h3>
+                                    <p class="card-text"><b>How To Use:</b>Apply a small amount to dampened skin, massage gently with the face wash.
+                                                                    
+                                                                  Rinse with water.
+                                                                    </p>
+                                     <p><b>Ingredients:</b>Raw Honey, Aloe Vera,Rose Extract, Anantmool, Nagkesar, Gajar Beej, DMDMH, Kathon CG.</p>
+                                    
+                                    <div class="product">
+                                        <button class="add-to-cart-btn" (click)="addToCart()">Add to Cart</button>
+                                    </div>
+                                    <div class="quantity-container">
+                                          <span>Quantity:</span>
+                                        <div>
+                                          <span class="quantity-btn" (click)="decrement()">-</span>
+                                          <span>{{ quantity }}</span>
+                                          <span class="quantity-btn" (click)="increment()">+</span>
+                                        </div>
+                                    </div>
+
+                                  </div>
+                                </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ./Team member -->
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div class="image-flip" ontouchstart="this.classList.toggle('hover');">
+                    <div class="mainflip">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="/assets/a2.jpg" alt="card image" style="width: 70%; height: 90%;"></p>
+                                    <h2 class="card-title">AVEENO</h2>
+                                    <h4 class="card-text">₹450</h4>
+                                    <!-- <a href="https://www.fiverr.com/share/qb8D02" class="btn btn-primary btn-sm"><i class="fa fa-plus"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h3 class="card-title"><b>GLOW AND CARE</b></h3>
+                                    <p class="card-text"><b>How To Use:</b>Apply a small amount to dampened skin, massage gently with the face wash.
+                                                                    Focus on T-Zone, chin, and forehead.
+                                                                  Rinse with water.
+                                                                    You may follow with your favorite serum or moisturizer.</p>
+                                     <p><b>Ingredients:</b>Raw Honey, Aloe Vera, Rose Extract, Anantmool, Nagkesar, Gajar Beej, Gulab Ark, Steam Distilled Water, Decyl Glucoside, DMDMH, Kathon CG.</p>
+                                    
+                                    <div class="product">
+                                        <button class="add-to-cart-btn" (click)="addToCart()">Add to Cart</button>
+                                    </div>
+                                    <div class="quantity-container">
+                                          <span>Quantity:</span>
+                                        <div>
+                                          <span class="quantity-btn" (click)="decrement()">-</span>
+                                          <span>{{ quantity }}</span>
+                                          <span class="quantity-btn" (click)="increment()">+</span>
+                                        </div>
+                                    </div>
+
+                                  </div>
+                                </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ./Team member -->
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div class="image-flip" ontouchstart="this.classList.toggle('hover');">
+                    <div class="mainflip">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="/assets/a3.jpg" alt="card image" style="width: 70%; height: 70%;"></p>
+                                    <h2 class="card-title"> PONDS MOISTURISER</h2>
+                                    <h4 class="card-text">₹200</h4>
+                                    <!-- <a href="https://www.fiverr.com/share/qb8D02" class="btn btn-primary btn-sm"><i class="fa fa-plus"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h3 class="card-title"><b> Honey Face </b></h3>
+                                    <p class="card-text"><b>How To Use:</b>Apply a small amount to dampened skin, massage gently with the face wash.
+                                                                    Focus on T-Zone, chin, and forehead.
+                                                                  Rinse with water.
+                                                                    You may follow with your favorite serum or moisturizer.</p>
+                                     <p><b>Ingredients:</b>Raw Honey, Aloe Vera, Rose Extract, Anantmool, Nagkesar, Gajar Beej, Gulab Ark, Steam Distilled Water, Decyl Glucoside, DMDMH, Kathon CG.</p>
+                                    
+                                    <div class="product">
+                                        <button class="add-to-cart-btn" (click)="addToCart()">Add to Cart</button>
+                                    </div>
+                                    <div class="quantity-container">
+                                          <span>Quantity:</span>
+                                        <div>
+                                          <span class="quantity-btn" (click)="decrement()">-</span>
+                                          <span>{{ quantity }}</span>
+                                          <span class="quantity-btn" (click)="increment()">+</span>
+                                        </div>
+                                    </div>
+
+                                  </div>
+                                </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ./Team member -->
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div class="image-flip" ontouchstart="this.classList.toggle('hover');">
+                    <div class="mainflip">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="/assets/a4.jpg" alt="card image" style="width: 70%; height: 70%;"></p>
+                                    <h2 class="card-title">CALFREE MOISTURISER</h2>
+                                    <h4 class="card-text">₹300</h4>
+                                    <!-- <a href="https://www.fiverr.com/share/qb8D02" class="btn btn-primary btn-sm"><i class="fa fa-plus"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h3 class="card-title"><b>CALFREE</b></h3>
+                                    <p class="card-text"><b>How To Use:</b>Apply a small amount to dampened skin, massage gently with the face wash.
+                                                                    Focus on T-Zone, chin, and forehead.
+                                                                  Rinse with water.
+                                                                    You may follow with your favorite serum or moisturizer.</p>
+                                     <p><b>Ingredients:</b>Raw Honey, Aloe Vera, Rose Extract, Anantmool, Nagkesar, Gajar Beej, Gulab Ark, Steam Distilled Water, Decyl Glucoside, DMDMH, Kathon CG.</p>
+                                    
+                                    <div class="product">
+                                        <button class="add-to-cart-btn" (click)="addToCart()">Add to Cart</button>
+                                    </div>
+                                    <div class="quantity-container">
+                                          <span>Quantity:</span>
+                                        <div>
+                                          <span class="quantity-btn" (click)="decrement()">-</span>
+                                          <span>{{ quantity }}</span>
+                                          <span class="quantity-btn" (click)="increment()">+</span>
+                                        </div>
+                                    </div>
+
+                                  </div>
+                                </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ./Team member -->
+            <!-- Team member -->
+            
+            <!-- ./Team member -->
+            <!-- Team member -->
+            
+</div></div></section>
+
+
+
+
+
+
+
+
+<section id="team" class="pb-5">
+    <div class="container">
+        <h5 class="section-title h1">SUNSCREENS</h5>
+        <div class="row">
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div class="image-flip" >
+                    <div class="mainflip flip-0">
+
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="/assets/sun1.jpg" alt="card image" style="width: 70%; height: 70%;"></p>
+                                    <h2 class="card-title">SLEETURE</h2>
+                                    <h4 class="card-text">345₹</h4>
+                                    <!-- <a href="https://www.fiverr.com/share/qb8D02" class="btn btn-primary btn-sm"><i class="fa fa-plus"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h3 class="card-title"><b>SLEETURE</b></h3>
+                                    <p class="card-text"><b>How To Use:</b>Apply a small amount to dampened skin, massage gently with the face wash.
+                                                                    
+                                                                  Rinse with water.
+                                                                    </p>
+                                     <p><b>Ingredients:</b>Raw Honey, Aloe Vera, Rose Extract, Anantmool, Nagkesar,  Decyl Glucoside, DMDMH, Kathon CG.</p>
+                                    
+                                    <div class="product">
+                                        <button class="add-to-cart-btn" (click)="addToCart()">Add to Cart</button>
+                                    </div>
+                                    <div class="quantity-container">
+                                          <span>Quantity:</span>
+                                        <div>
+                                          <span class="quantity-btn" (click)="decrement()">-</span>
+                                          <span>{{ quantity }}</span>
+                                          <span class="quantity-btn" (click)="increment()">+</span>
+                                        </div>
+                                    </div>
+
+                                  </div>
+                                </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ./Team member -->
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div class="image-flip" ontouchstart="this.classList.toggle('hover');">
+                    <div class="mainflip">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="/assets/sun2.jpg" alt="card image" style="width: 70%; height: 90%;"></p>
+                                    <h2 class="card-title">STAY AWAY ACNE</h2>
+                                    <h4 class="card-text">345₹</h4>
+                                    <!-- <a href="https://www.fiverr.com/share/qb8D02" class="btn btn-primary btn-sm"><i class="fa fa-plus"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h3 class="card-title"><b>STAY AWAY ACNE</b></h3>
+                                    <p class="card-text"><b>How To Use:</b>Apply a small amount to dampened skin, massage gently with the face wash.
+                                                                    Focus on T-Zone, chin, and forehead.
+                                                                  Rinse with water.
+                                                                    You may follow with your favorite serum or moisturizer.</p>
+                                     <p><b>Ingredients:</b>Raw Honey, Aloe Vera, Rose Extract, Anantmool, Nagkesar, Gajar Beej, Gulab Ark, Steam Distilled Water, Decyl Glucoside, DMDMH, Kathon CG.</p>
+                                    
+                                    <div class="product">
+                                        <button class="add-to-cart-btn" (click)="addToCart()">Add to Cart</button>
+                                    </div>
+                                    <div class="quantity-container">
+                                          <span>Quantity:</span>
+                                        <div>
+                                          <span class="quantity-btn" (click)="decrement()">-</span>
+                                          <span>{{ quantity }}</span>
+                                          <span class="quantity-btn" (click)="increment()">+</span>
+                                        </div>
+                                    </div>
+
+                                  </div>
+                                </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ./Team member -->
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div class="image-flip" ontouchstart="this.classList.toggle('hover');">
+                    <div class="mainflip">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="/assets/sun3.jpg" alt="card image" style="width: 70%; height: 70%;"></p>
+                                    <h2 class="card-title">CHERRY CHERISMA</h2>
+                                    <h4 class="card-text">345₹</h4>
+                                    <!-- <a href="https://www.fiverr.com/share/qb8D02" class="btn btn-primary btn-sm"><i class="fa fa-plus"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h3 class="card-title"><b>Shubhr Honey Face Cleanser</b></h3>
+                                    <p class="card-text"><b>How To Use:</b>Apply a small amount to dampened skin, massage gently with the face wash.
+                                                                    Focus on T-Zone, chin, and forehead.
+                                                                  Rinse with water.
+                                                                    You may follow with your favorite serum or moisturizer.</p>
+                                     <p><b>Ingredients:</b>Raw Honey, Aloe Vera, Rose Extract, Anantmool, Nagkesar, Gajar Beej, Gulab Ark, Steam Distilled Water, Decyl Glucoside, DMDMH, Kathon CG.</p>
+                                    
+                                    <div class="product">
+                                        <button class="add-to-cart-btn" (click)="addToCart()">Add to Cart</button>
+                                    </div>
+                                    <div class="quantity-container">
+                                          <span>Quantity:</span>
+                                        <div>
+                                          <span class="quantity-btn" (click)="decrement()">-</span>
+                                          <span>{{ quantity }}</span>
+                                          <span class="quantity-btn" (click)="increment()">+</span>
+                                        </div>
+                                    </div>
+
+                                  </div>
+                                </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ./Team member -->
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div class="image-flip" ontouchstart="this.classList.toggle('hover');">
+                    <div class="mainflip">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="/assets/sun4.jpg" alt="card image" style="width: 70%; height: 70%;"></p>
+                                    <h2 class="card-title">BLUEBERRY</h2>
+                                    <h4 class="card-text">345₹</h4>
+                                    <!-- <a href="https://www.fiverr.com/share/qb8D02" class="btn btn-primary btn-sm"><i class="fa fa-plus"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h3 class="card-title"><b>BLUEBERRY</b></h3>
+                                    <p class="card-text"><b>How To Use:</b>Apply a small amount to dampened skin, massage gently with the face wash.
+                                                                    Focus on T-Zone, chin, and forehead.
+                                                                  Rinse with water.
+                                                                    You may follow with your favorite serum or moisturizer.</p>
+                                     <p><b>Ingredients:</b>Raw Honey, Aloe Vera, Rose Extract, Anantmool, Nagkesar, Gajar Beej, Gulab Ark, Steam Distilled Water, Decyl Glucoside, DMDMH, Kathon CG.</p>
+                                    
+                                    <div class="product">
+                                        <button class="add-to-cart-btn" (click)="addToCart()">Add to Cart</button>
+                                    </div>
+                                    <div class="quantity-container">
+                                          <span>Quantity:</span>
+                                        <div>
+                                          <span class="quantity-btn" (click)="decrement()">-</span>
+                                          <span>{{ quantity }}</span>
+                                          <span class="quantity-btn" (click)="increment()">+</span>
+                                        </div>
+                                    </div>
+
+                                  </div>
+                                </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ./Team member -->
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div class="image-flip" ontouchstart="this.classList.toggle('hover');">
+                    <div class="mainflip">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="/assets/sun5.jpg"></p>
+                                    <h2 class="card-title">STEELDEAL</h2>
+                                    <h4 class="card-text">345₹</h4>
+                                    <!-- <a href="https://www.fiverr.com/share/qb8D02" class="btn btn-primary btn-sm"><i class="fa fa-plus"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h3 class="card-title"><b>Shubhr Honey Face Cleanser</b></h3>
+                                    <p class="card-text"><b>How To Use:</b>Apply a small amount to dampened skin, massage gently with the face wash.
+                                                                    Focus on T-Zone, chin, and forehead.
+                                                                  Rinse with water.
+                                                                    You may follow with your favorite serum or moisturizer.</p>
+                                     <p><b>Ingredients:</b>Raw Honey, Aloe Vera, Rose Extract, Anantmool, Nagkesar, Gajar Beej, Gulab Ark, Steam Distilled Water, Decyl Glucoside, DMDMH, Kathon CG.</p>
+                                    
+                                    <div class="product">
+                                        <button class="add-to-cart-btn" (click)="addToCart()">Add to Cart</button>
+                                    </div>
+                                    <div class="quantity-container">
+                                          <span>Quantity:</span>
+                                        <div>
+                                          <span class="quantity-btn" (click)="decrement()">-</span>
+                                          <span>{{ quantity }}</span>
+                                          <span class="quantity-btn" (click)="increment()">+</span>
+                                        </div>
+                                    </div>
+
+                                  </div>
+                                </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ./Team member -->
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div class="image-flip" ontouchstart="this.classList.toggle('hover');">
+                    <div class="mainflip">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="/assets/sun6.jpg" style="width: 70%; height: 30%;"></p>
+                                    <h2 class="card-title">HURBER BROWER</h2>
+                                    <h4 class="card-text">345₹</h4>
+                                    <!-- <a href="https://www.fiverr.com/share/qb8D02" class="btn btn-primary btn-sm"><i class="fa fa-plus"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h3 class="card-title"><b>Shubhr Honey Face Cleanser</b></h3>
+                                    <p class="card-text"><b>How To Use:</b>Apply a small amount to dampened skin, massage gently with the face wash.
+                                                                    Focus on T-Zone, chin, and forehead.
+                                                                  Rinse with water.
+                                                                    You may follow with your favorite serum or moisturizer.</p>
+                                     <p><b>Ingredients:</b>Raw Honey, Aloe Vera, Rose Extract, Anantmool, Nagkesar, Gajar Beej, Gulab Ark, Steam Distilled Water, Decyl Glucoside, DMDMH, Kathon CG.</p>
+                                    
+                                    <div class="product">
+                                        <button class="add-to-cart-btn" (click)="addToCart()">Add to Cart</button>
+                                    </div>
+                                    <div class="quantity-container">
+                                          <span>Quantity:</span>
+                                        <div>
+                                          <span class="quantity-btn" (click)="decrement()">-</span>
+                                          <span>{{ quantity }}</span>
+                                          <span class="quantity-btn" (click)="increment()">+</span>
+                                        </div>
+                                    </div>
+
+                                  </div>
+                                </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+</div></div></section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section id="team" class="pb-5">
+    <div class="container">
+        <h5 class="section-title h1">FACE WASH</h5>
+        <div class="row">
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div class="image-flip" >
+                    <div class="mainflip flip-0">
+
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="/assets/fa1.jpg" alt="card image" style="width: 70%; height: 70%;"></p>
+                                    <h2 class="card-title">CLEAN  AND CLEAR</h2>
+                                    <h4 class="card-text">345₹</h4>
+                                    <!-- <a href="https://www.fiverr.com/share/qb8D02" class="btn btn-primary btn-sm"><i class="fa fa-plus"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h3 class="card-title"><b>CLEAN  AND CLEAR</b></h3>
+                                    <p class="card-text"><b>How To Use:</b>Apply a small amount to dampened skin, massage gently with the face wash.
+                                                                    
+                                                                  Rinse with water.
+                                                                    </p>
+                                     <p><b>Ingredients:</b>Raw Honey, Aloe Vera, Rose Extract, Anantmool, Nagkesar,  Decyl Glucoside, DMDMH, Kathon CG.</p>
+                                    
+                                    <div class="product">
+                                        <button class="add-to-cart-btn" (click)="addToCart()">Add to Cart</button>
+                                    </div>
+                                    <div class="quantity-container">
+                                          <span>Quantity:</span>
+                                        <div>
+                                          <span class="quantity-btn" (click)="decrement()">-</span>
+                                          <span>{{ quantity }}</span>
+                                          <span class="quantity-btn" (click)="increment()">+</span>
+                                        </div>
+                                    </div>
+
+                                  </div>
+                                </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ./Team member -->
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div class="image-flip" ontouchstart="this.classList.toggle('hover');">
+                    <div class="mainflip">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="/assets/f2.jpg" alt="card image" style="width: 70%; height: 90%;"></p>
+                                    <h2 class="card-title">HIMALAYAN HERBALS</h2>
+                                    <h4 class="card-text">345₹</h4>
+                                    <!-- <a href="https://www.fiverr.com/share/qb8D02" class="btn btn-primary btn-sm"><i class="fa fa-plus"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h3 class="card-title"><b>HIMALAYAN HERBALS</b></h3>
+                                    <p class="card-text"><b>How To Use:</b>Apply a small amount to dampened skin, massage gently with the face wash.
+                                                                    Focus on T-Zone, chin, and forehead.
+                                                                  Rinse with water.
+                                                                    You may follow with your favorite serum or moisturizer.</p>
+                                     <p><b>Ingredients:</b>Raw Honey, Aloe Vera, Rose Extract, Anantmool, Nagkesar, Gajar Beej, Gulab Ark, Steam Distilled Water, Decyl Glucoside, DMDMH, Kathon CG.</p>
+                                    
+                                    <div class="product">
+                                        <button class="add-to-cart-btn" (click)="addToCart()">Add to Cart</button>
+                                    </div>
+                                    <div class="quantity-container">
+                                          <span>Quantity:</span>
+                                        <div>
+                                          <span class="quantity-btn" (click)="decrement()">-</span>
+                                          <span>{{ quantity }}</span>
+                                          <span class="quantity-btn" (click)="increment()">+</span>
+                                        </div>
+                                    </div>
+
+                                  </div>
+                                </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ./Team member -->
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div class="image-flip" ontouchstart="this.classList.toggle('hover');">
+                    <div class="mainflip">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="/assets/f3.jpg" alt="card image" style="width: 70%; height: 70%;"></p>
+                                    <h2 class="card-title">PONYPOT</h2>
+                                    <h4 class="card-text">345₹</h4>
+                                    <!-- <a href="https://www.fiverr.com/share/qb8D02" class="btn btn-primary btn-sm"><i class="fa fa-plus"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h3 class="card-title"><b>Shubhr Honey Face Cleanser</b></h3>
+                                    <p class="card-text"><b>How To Use:</b>Apply a small amount to dampened skin, massage gently with the face wash.
+                                                                    Focus on T-Zone, chin, and forehead.
+                                                                  Rinse with water.
+                                                                    You may follow with your favorite serum or moisturizer.</p>
+                                     <p><b>Ingredients:</b>Raw Honey, Aloe Vera, Rose Extract, Anantmool, Nagkesar, Gajar Beej, Gulab Ark, Steam Distilled Water, Decyl Glucoside, DMDMH, Kathon CG.</p>
+                                    
+                                    <div class="product">
+                                        <button class="add-to-cart-btn" (click)="addToCart()">Add to Cart</button>
+                                    </div>
+                                    <div class="quantity-container">
+                                          <span>Quantity:</span>
+                                        <div>
+                                          <span class="quantity-btn" (click)="decrement()">-</span>
+                                          <span>{{ quantity }}</span>
+                                          <span class="quantity-btn" (click)="increment()">+</span>
+                                        </div>
+                                    </div>
+
+                                  </div>
+                                </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ./Team member -->
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div class="image-flip" ontouchstart="this.classList.toggle('hover');">
+                    <div class="mainflip">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="/assets/f4.webp" alt="card image" style="width: 70%; height: 70%;"></p>
+                                    <h2 class="card-title">HONEY COMB</h2>
+                                    <h4 class="card-text">345₹</h4>
+                                    <!-- <a href="https://www.fiverr.com/share/qb8D02" class="btn btn-primary btn-sm"><i class="fa fa-plus"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h3 class="card-title"><b>Shubhr Honey Face Cleanser</b></h3>
+                                    <p class="card-text"><b>How To Use:</b>Apply a small amount to dampened skin, massage gently with the face wash.
+                                                                    Focus on T-Zone, chin, and forehead.
+                                                                  Rinse with water.
+                                                                    You may follow with your favorite serum or moisturizer.</p>
+                                     <p><b>Ingredients:</b>Raw Honey, Aloe Vera, Rose Extract, Anantmool, Nagkesar, Gajar Beej, Gulab Ark, Steam Distilled Water, Decyl Glucoside, DMDMH, Kathon CG.</p>
+                                    
+                                    <div class="product">
+                                        <button class="add-to-cart-btn" (click)="addToCart()">Add to Cart</button>
+                                    </div>
+                                    <div class="quantity-container">
+                                          <span>Quantity:</span>
+                                        <div>
+                                          <span class="quantity-btn" (click)="decrement()">-</span>
+                                          <span>{{ quantity }}</span>
+                                          <span class="quantity-btn" (click)="increment()">+</span>
+                                        </div>
+                                    </div>
+
+                                  </div>
+                                </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ./Team member -->
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div class="image-flip" ontouchstart="this.classList.toggle('hover');">
+                    <div class="mainflip">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="/assets/f5.jpg"></p>
+                                    <h2 class="card-title">NUPURE</h2>
+                                    <h4 class="card-text">345₹</h4>
+                                    <!-- <a href="https://www.fiverr.com/share/qb8D02" class="btn btn-primary btn-sm"><i class="fa fa-plus"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h3 class="card-title"><b>NUPURE</b></h3>
+                                    <p class="card-text"><b>How To Use:</b>Apply a small amount to dampened skin, massage gently with the face wash.
+                                                                    Focus on T-Zone, chin, and forehead.
+                                                                  Rinse with water.
+                                                                    You may follow with your favorite serum or moisturizer.</p>
+                                     <p><b>Ingredients:</b>Raw Honey, Aloe Vera, Rose Extract, Anantmool, Nagkesar, Gajar Beej, Gulab Ark, Steam Distilled Water, Decyl Glucoside, DMDMH, Kathon CG.</p>
+                                    
+                                    <div class="product">
+                                        <button class="add-to-cart-btn" (click)="addToCart()">Add to Cart</button>
+                                    </div>
+                                    <div class="quantity-container">
+                                          <span>Quantity:</span>
+                                        <div>
+                                          <span class="quantity-btn" (click)="decrement()">-</span>
+                                          <span>{{ quantity }}</span>
+                                          <span class="quantity-btn" (click)="increment()">+</span>
+                                        </div>
+                                    </div>
+
+                                  </div>
+                                </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ./Team member -->
+            <!-- Team member -->
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div class="image-flip" ontouchstart="this.classList.toggle('hover');">
+                    <div class="mainflip">
+                        <div class="frontside">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <p><img class=" img-fluid" src="/assets/f6.jpg" style="width: 70%; height: 30%;"></p>
+                                    <h2 class="card-title">GREENGROW</h2>
+                                    <h4 class="card-text">345₹</h4>
+                                    <!-- <a href="https://www.fiverr.com/share/qb8D02" class="btn btn-primary btn-sm"><i class="fa fa-plus"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="backside">
+                            <div class="card">
+                                <div class="card-body text-center mt-4">
+                                    <h3 class="card-title"><b>GREENGROW</b></h3>
+                                    <p class="card-text"><b>How To Use:</b>Apply a small amount to dampened skin, massage gently with the face wash.
+                                                                    Focus on T-Zone, chin, and forehead.
+                                                                  Rinse with water.
+                                                                    You may follow with your favorite serum or moisturizer.</p>
+                                     <p><b>Ingredients:</b>Raw Honey, Aloe Vera, Rose Extract, Anantmool, Nagkesar, Gajar Beej, Gulab Ark, Steam Distilled Water, Decyl Glucoside, DMDMH, Kathon CG.</p>
+                                    
+                                    <div class="product">
+                                        <button class="add-to-cart-btn" (click)="addToCart()">Add to Cart</button>
+                                    </div>
+                                    <div class="quantity-container">
+                                          <span>Quantity:</span>
+                                        <div>
+                                          <span class="quantity-btn" (click)="decrement()">-</span>
+                                          <span>{{ quantity }}</span>
+                                          <span class="quantity-btn" (click)="increment()">+</span>
+                                        </div>
+                                    </div>
+
+                                  </div>
+                                </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+</div></div></section>           
+
+</body></html>
+
